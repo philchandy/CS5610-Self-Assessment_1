@@ -1,0 +1,140 @@
+html, body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+body {
+    margin: 0;
+}
+
+nav {
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 2px solid black;
+    display: flex;
+    padding: 1em;
+    background-color: gray;
+}
+
+ul.subsection-list {
+    list-style-type:decimal;
+    padding: 0;
+    margin: 0;
+    /* gap: 20px;    */
+    margin-left: 3em;
+}
+
+div.title {
+    text-align: left; 
+}
+
+ul.links {
+    display: flex;
+    justify-content: right;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    gap: 1em;
+}
+
+div.content {
+    margin-left: 1.5em;
+    margin-right: 1.5em;
+}
+
+div.subsections {
+    margin-top: 1.5em;
+    
+}
+
+div.footer {
+    text-align: center;
+    border-top: 2px solid black;
+    
+}
+
+p.subsection-text-content {
+    text-align: left;
+    margin-left: 3em;
+    margin-right: 3em;
+}
+
+div.grid {
+    
+    justify-content: center;
+}
+
+div.row {
+    display: flex;
+    border: 1px solid black;
+    
+}
+
+span.cell {
+    flex: 1;
+    text-align: center;
+    border-right: 1px solid black;
+    padding: 1em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.gallery-cell {
+    width: 100px;
+    height: 60px;
+    background: #e73838;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+footer {
+    text-align: center;
+    border-top: 2px solid black;
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    background: gray; 
+    z-index: 100;
+}
+
+div.position-boxes {
+    display: flex;
+    gap: 1em;
+    margin-bottom: 5em;
+}
+
+div.position-box {
+    width: 50px;
+    height: 50px;
+    border: 2px dotted black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: small;
+}
+.position-static {
+    position: static;
+    background-color: lightblue;
+}
+.position-relative {
+    position: relative;
+    top: 10px;
+    left: 60px;
+    background-color: lightblue;
+}
+.position-absolute {
+    position: absolute;
+    top: 5%;
+    left: 50%;
+    background-color: lightblue;
+}
+.position-fixed {
+    position: fixed;
+    bottom: 80px;
+    right: 10px;
+    background-color: lightblue;
+}
+
